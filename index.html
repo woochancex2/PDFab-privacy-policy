@@ -6,18 +6,19 @@
     <title>PDFab Privacy Policy</title>
     <meta
       name="description"
-      content="Privacy Policy for PDFab, an Android-first local PDF utility app."
+      content="Privacy Policy for PDFab, including local-first PDF handling, AI features, ads, analytics, and SDK disclosures."
     />
     <style>
       :root {
         color-scheme: light;
-        --bg: #f7f1e8;
+        --bg: #f6f1e7;
         --surface: rgba(255, 255, 255, 0.88);
-        --text: #1f2c24;
-        --muted: #56645b;
-        --accent: #c36b2d;
-        --border: rgba(31, 44, 36, 0.08);
-        --shadow: 0 28px 70px rgba(31, 44, 36, 0.12);
+        --surface-strong: #ffffff;
+        --text: #1f2a21;
+        --muted: #536057;
+        --accent: #b86127;
+        --border: rgba(31, 42, 33, 0.08);
+        --shadow: 0 24px 70px rgba(31, 42, 33, 0.12);
       }
 
       * {
@@ -27,16 +28,16 @@
       body {
         margin: 0;
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background:
+          radial-gradient(circle at top left, rgba(184, 97, 39, 0.12), transparent 34%),
+          linear-gradient(180deg, #f7efe4 0%, var(--bg) 100%);
         color: var(--text);
         line-height: 1.65;
-        background:
-          radial-gradient(circle at top left, rgba(195, 107, 45, 0.12), transparent 32%),
-          linear-gradient(180deg, #faf3e8 0%, var(--bg) 100%);
       }
 
       main {
-        width: min(860px, calc(100% - 32px));
-        margin: 32px auto 72px;
+        width: min(920px, calc(100% - 32px));
+        margin: 40px auto 72px;
       }
 
       .hero,
@@ -102,6 +103,12 @@
         margin: 0 0 12px;
       }
 
+      p:last-child,
+      ul:last-child,
+      li:last-child {
+        margin-bottom: 0;
+      }
+
       ul {
         margin: 0;
         padding-left: 20px;
@@ -116,7 +123,7 @@
       }
 
       .note {
-        background: #fffdf9;
+        background: var(--surface-strong);
         border-left: 4px solid var(--accent);
         border-radius: 18px;
         padding: 16px 18px;
@@ -131,7 +138,7 @@
 
       @media (max-width: 640px) {
         main {
-          width: min(100% - 20px, 860px);
+          width: min(100% - 20px, 920px);
           margin-top: 20px;
         }
 
@@ -151,11 +158,11 @@
         <p class="lead">
           PDFab is an Android-first PDF utility app built around local-first
           document handling. This page explains how the current app handles
-          files, OCR text, signatures, explicit sharing, and third-party SDK
-          data.
+          documents, AI-assisted document features, explicit sharing, ads,
+          analytics, and third-party SDK data.
         </p>
         <div class="meta">
-          Effective date: <strong>2026-03-20</strong><br />
+          Effective date: <strong>2026-04-13</strong><br />
           App: <strong>PDFab</strong><br />
           Developer: <strong>Bitglass</strong><br />
           Public policy URL:
@@ -169,8 +176,14 @@
         <section class="card">
           <h2>1. What PDFab Does</h2>
           <p>
-            PDFab lets you open, organize, convert, scan, sign, and extract
-            text from PDF documents on your device.
+            PDFab lets you open, organize, convert, scan, sign, compress, and
+            extract text from PDF documents on your device.
+          </p>
+          <p>
+            The current Android build also includes AI-related document
+            features for local redaction, translated PDF output, summary
+            generation, AI chat over attached documents, and semantic search
+            inside the local file library.
           </p>
           <p>
             The app is designed around a local-first workflow for core document
@@ -185,8 +198,13 @@
             <li>PDF files you choose to open or import</li>
             <li>Images or camera captures you choose for scan or conversion flows</li>
             <li>OCR text extracted from documents you select</li>
+            <li>Semantic index entries and document search metadata</li>
+            <li>Text blocks extracted for translation, summary, AI chat, or sensitive-content detection</li>
+            <li>New local output PDFs created by translation, redaction, or other processing flows</li>
+            <li>Summary outputs or saved result files you choose to keep</li>
             <li>Signature assets you create inside the app</li>
             <li>Temporary files created during processing</li>
+            <li>Local settings, ad privacy choice state, and task progress state</li>
           </ul>
           <p>
             Based on the current app behavior, core document handling is
@@ -199,7 +217,8 @@
           <h2>3. Explicit Export and Sharing</h2>
           <p>
             When you choose to export, reveal, or share a file, PDFab may pass
-            that file to another app or location that you explicitly selected.
+            that file to another app, location, or system share target that
+            you explicitly selected.
           </p>
           <p>
             These transfers happen only as part of a user-initiated action. The
@@ -209,41 +228,28 @@
         </section>
 
         <section class="card">
-          <h2>4. Advertising and SDK Data</h2>
+          <h2>4. Advertising, Analytics, and SDK Data</h2>
           <p>The current Android build includes third-party Google SDKs such as:</p>
           <ul>
             <li>Google Mobile Ads SDK</li>
-            <li>Google ML Kit SDKs used for document scanning and text recognition</li>
+            <li>Firebase Analytics</li>
+            <li>Google ML Kit Document Scanner</li>
+            <li>Google ML Kit Text Recognition</li>
+            <li>Google ML Kit Language ID</li>
+            <li>Google ML Kit Translation</li>
           </ul>
           <p>
             According to Google's published disclosure guidance, the current
-            SDK stack may process data such as approximate location inferred
-            from IP address, app interaction signals, diagnostics, and device
-            or other identifiers.
+            SDK stack may process approximate location inferred from IP
+            address, app interaction signals, diagnostics, and device,
+            installation, advertising, or other identifiers.
           </p>
           <p>
-            For the current build, our Google Play Data safety answers are
-            driven primarily by these SDK disclosures rather than by the
-            app's local document workflows.
-          </p>
-          <ul>
-            <li>
-              Google Mobile Ads SDK may collect and share approximate location,
-              app interactions, diagnostics, and device or other identifiers
-              for advertising, analytics, and security-related purposes.
-            </li>
-            <li>
-              Google ML Kit SDKs may collect diagnostics, usage analytics
-              signals, and installation-related identifiers for service
-              operation and quality improvement. Based on Google's published
-              disclosure, ML Kit diagnostics are not described as being shared
-              with third parties in the same way as Google Mobile Ads data.
-            </li>
-          </ul>
-          <p>
-            These SDK-related data flows are governed in part by Google's own
-            privacy and SDK policies. Our Play Store Data safety section should
-            be read together with this policy.
+            Firebase Analytics is initialized in the current Android build and
+            is used for app bootstrap and ad-lifecycle event telemetry. Google
+            Mobile Ads and consent-related SDK flows may process ad identifiers
+            and privacy choice signals. ML Kit SDKs may collect diagnostics,
+            usage analytics signals, and installation-related identifiers.
           </p>
           <div class="note">
             References:<br />
@@ -254,61 +260,56 @@
         </section>
 
         <section class="card">
-          <h2>5. Accounts and Cloud Storage</h2>
+          <h2>5. Permissions and Background Processing</h2>
+          <p>Based on the current Android build, the app may use:</p>
+          <ul>
+            <li><code>INTERNET</code> for ads, analytics, consent flows, and SDK communication where applicable</li>
+            <li><code>POST_NOTIFICATIONS</code> so long-running AI jobs can show progress or completion status</li>
+            <li><code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_DATA_SYNC</code> so certain long-running AI jobs can continue while the app is backgrounded</li>
+          </ul>
+          <p>
+            The app also uses platform document, file, and sharing APIs when
+            you import content or explicitly export it.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>6. Accounts and Cloud Storage</h2>
           <p>
             Based on the current app build, PDFab does not require you to
             create a user account in order to use its core features.
           </p>
           <p>
             The current app does not provide a first-party cloud account system
-            for storing your PDF library, OCR text, or signature history on our
-            own backend.
+            for storing your PDF library, OCR text, AI summaries, translation
+            outputs, or signature history on our own backend.
           </p>
         </section>
 
         <section class="card">
-          <h2>6. Data Retention and Deletion</h2>
+          <h2>7. Data Retention and Deletion</h2>
           <ul>
-            <li>
-              Core documents, scans, OCR results, and signature assets stay on
-              your device unless you explicitly export or share them.
-            </li>
-            <li>
-              Files kept inside the app remain on your device until you delete
-              them, clear them using in-app cleanup controls, or uninstall the
-              app.
-            </li>
-            <li>
-              Certain temporary or sensitive files may be removed automatically
-              by the app's cleanup behavior depending on the feature and your
-              settings.
-            </li>
-            <li>
-              If you explicitly export or share a file outside the app, that
-              external copy may remain available until you delete it from the
-              destination app, service, or storage location.
-            </li>
-            <li>
-              Because the current app does not maintain first-party user
-              accounts or a first-party cloud backend for your document data,
-              there is no server-side account deletion workflow for core PDFab
-              document content at this time.
-            </li>
+            <li>Core documents, scans, OCR results, semantic search indexes, AI outputs, and signature assets stay on your device unless you explicitly export or share them.</li>
+            <li>Files kept inside the app remain on your device until you delete them, use cleanup controls, or uninstall the app.</li>
+            <li>Certain temporary or sensitive files may be removed automatically by the app's cleanup behavior depending on the feature and your settings.</li>
+            <li>If you explicitly export or share a file outside the app, that external copy may remain available until you delete it from the destination app, service, or storage location.</li>
+            <li>Because the current app does not maintain first-party user accounts or a first-party cloud backend for your document data, there is no server-side deletion workflow for core PDFab document content at this time.</li>
           </ul>
         </section>
 
         <section class="card">
-          <h2>7. Local Security Measures</h2>
+          <h2>8. Local Security Measures</h2>
           <ul>
             <li>Private-by-default output handling until you explicitly export or reveal files</li>
             <li>Encrypted local storage support for signature asset secrets</li>
             <li>Automatic cleanup behavior for certain temporary or sensitive content</li>
             <li>Automatic clearing of copied OCR text from the clipboard after a short delay</li>
+            <li>Settings access for reviewing ad privacy choices where regionally applicable</li>
           </ul>
         </section>
 
         <section class="card">
-          <h2>8. Children</h2>
+          <h2>9. Children</h2>
           <p>
             PDFab is a general productivity utility app and is not designed
             specifically for children.
@@ -316,16 +317,16 @@
         </section>
 
         <section class="card">
-          <h2>9. Changes To This Policy</h2>
+          <h2>10. Changes To This Policy</h2>
           <p>
-            We may update this Privacy Policy as the product changes. If we make
-            material changes, we will update the effective date shown at the top
-            of this page.
+            We may update this Privacy Policy as the product changes. If we
+            make material changes, we will update the effective date shown at
+            the top of this page.
           </p>
         </section>
 
         <section class="card">
-          <h2>10. Contact</h2>
+          <h2>11. Contact</h2>
           <p>
             Developer: <strong>Bitglass</strong>
           </p>
@@ -338,7 +339,10 @@
         </section>
       </div>
 
-      <p class="footer">This site contains only the PDFab privacy policy and no app source code.</p>
+      <p class="footer">
+        This page should stay aligned with the in-app privacy summary and the
+        Google Play Data safety disclosures.
+      </p>
     </main>
   </body>
 </html>
